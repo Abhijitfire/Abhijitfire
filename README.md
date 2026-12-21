@@ -1,50 +1,157 @@
-# Hello, my name is Abhijit Sarkar 
+# Abhijit Sarkar
+### Senior Flutter Developer | Fintech & Enterprise Mobile Applications | Secure Mobile Architecture
 
-## About Me
+Building secure, scalable and high-performance mobile applications that solve real business problems.
 
-As a software developer, I work on solutions for online banking. currently developing scalable and safe fintech applications that enable universal access to banking.
+I am a Flutter Developer with professional experience developing fintech, digital banking, enterprise and consumer-facing mobile applications. My work focuses on delivering reliable mobile experiences through clean architecture, secure API integrations, performance optimisation and maintainable application design.
 
-## My Current Projects
+I enjoy transforming complex business requirements into intuitive mobile products used by real users.
 
-**UNO DIGITAL BANK** A feature-rich online banking system with HyperVerge integrated for AI-driven KYC verification
-SHA encryption and SSL pinning were put into place for security.
-Built-in QR code payment system; OTP-based mobile number verification; Bangko Sentral ng Pilipinas (BSP) license
+---
 
-[Get it from the Play Store](https://play.google.com/store/apps/details?id=com.iexceed.unoConsumerBanking&hl=en)
-[Get it from the Play Store](https://play.google.com/store/apps/details?id=com.unotasker.customer&hl=en_IN)
+## 🚀 Featured Projects
 
-## Technology Stack
+### 1. UNO Digital Bank
+**Digital Banking | Fintech | Flutter**
 
-The development of mobile
-Payment gateway integration, RESTful APIs, and Android (Native/Hybrid)
+Worked on a feature-rich digital banking application designed to simplify digital banking experiences.
 
-**Security**
-SHA-256/SHA-512 encryption, SSL/TLS pinning, multi-factor authentication, and biometric authentication
+**Key contributions and technologies:**
+- Integrated HyperVerge SDK for AI-powered identity verification and Video KYC.
+- Implemented secure API communication and SSL certificate pinning.
+- Worked with RSA-OAEP encryption and SHA-256 hashing for security-related workflows.
+- Implemented mobile OTP authentication and session management.
+- Integrated QR-based banking workflows.
+- Developed reusable application components and managed state across multiple screens.
+- Worked with banking APIs and Firebase services.
 
-Integrations
-HyperVerge SDK (Identity Verification/KYC)
-SMS gateway, QR code scanner, and Mastercard API
-APIs for banking
+**Application:** [Download UNO Digital Bank](https://play.google.com/store/apps/details?id=com.iexceed.unoConsumerBanking)
 
-## Competencies
+### 2. UNO Tasker
+**Enterprise Application | Task Management | Flutter**
 
-Development of Mobile Apps; Fintech Solutions; API Integration; Security Implementation; and Banking Compliance
-Systems of Payment
+A task-oriented application focused on simplifying operational workflows and user interactions.
 
+**Areas of development:**
+- Mobile application development using Flutter.
+- REST API integration.
+- State management and reusable UI components.
+- User authentication and application workflows.
+- Responsive interfaces and maintainable code.
 
-## Learning Right Now
+**Application:** [Download UNO Tasker](https://play.google.com/store/apps/details?id=com.unotasker.customer)
 
-Sophisticated security measures
-Blockchain technology; cloud infrastructure; and fintech's use of AI and ML
+### 3. Tata Neu
+**Enterprise Super App | E-commerce | Consumer Technology**
 
-## Reach Out
+Worked on mobile application development for a large-scale consumer ecosystem.
 
-Developing digital banking solutions - 💼 Enthusiastic about encryption and security - 🚀 I'm always learning new technologies! 📫 Please get in touch if you want to work together!
+**Technical experience:**
+- Flutter application development.
+- State management using Provider, BLoC and MobX.
+- API integration and data handling.
+- Performance optimisation and lazy loading.
+- Reusable UI components and modular development.
 
-## Stats on GitHub
+**Application:** [Tata Neu – Google Play](https://play.google.com/store/search?q=Tata%20Neu&c=apps)
 
-Oh![GitHub stats for Abhijit](https://github-readme-stats.vercel.app/api? username=Abhijitfire&show_icons=true&theme=dark)
+### 4. Quest Mall
+**Retail | Shopping | Location-Based Services**
 
-The ---
+Worked on mobile application features supporting retail discovery and customer engagement.
 
-One line of code at a time, "Building secure financial solutions"
+**Technical experience:**
+- Flutter UI development.
+- Google Maps integration.
+- Firebase services and push notifications.
+- API integration.
+- Location-based features and user experience improvements.
+
+**Application:** [Quest Mall – Google Play](https://play.google.com/store/search?q=Quest%20Mall&c=apps)
+
+---
+
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Mobile Development | Flutter, Dart, Android |
+| State Management | Provider, BLoC, Riverpod, MobX |
+| Architecture | Clean Architecture, MVVM, Modular Architecture |
+| API Integration | REST APIs, Dio, HTTP, JSON |
+| Backend & Cloud | Firebase, Supabase |
+| Local Storage | SQLite, Isar, Shared Preferences |
+| Security | RSA-OAEP, SHA-256, SSL Pinning, OTP, Biometrics |
+| Integrations | HyperVerge, Google Maps, QR Code, Payment APIs |
+| Development Tools | Git, GitHub, Android Studio, VS Code, Postman |
+| Monitoring | Firebase Crashlytics, Firebase Analytics |
+
+---
+
+## 🔐 Fintech & Application Security
+
+I have practical experience working with security-sensitive mobile application workflows.
+
+- Secure REST API communication.
+- SSL certificate pinning.
+- RSA-based encryption workflows.
+- SHA-256 hashing.
+- OTP-based authentication.
+- Biometric authentication.
+- Session handling and timeout management.
+- Identity verification and Video KYC integration.
+
+My focus is to build applications where security, usability and reliability work together.
+
+---
+
+## 💡 What I Bring to a Development Team
+
+- Experience working on fintech and enterprise applications.
+- Ability to translate Figma designs into responsive Flutter interfaces.
+- Strong understanding of API-driven mobile applications.
+- Experience implementing reusable widgets and scalable application architecture.
+- Debugging, performance optimisation and production issue resolution.
+- Collaboration with backend developers, designers and QA teams.
+- Focus on maintainable code and practical business outcomes.
+
+---
+
+## 📚 Currently Exploring
+
+- Advanced Flutter performance optimisation.
+- Secure mobile application architecture.
+- Microsoft Azure and cloud infrastructure.
+- AI-powered features in mobile applications.
+- Scalable backend integration and distributed systems.
+
+---
+
+## 📊 GitHub Statistics
+
+![Abhijit's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Abhijitfire&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Abhijitfire&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 🤝 Let's Connect
+
+I am interested in opportunities involving:
+
+- Flutter Developer / Senior Flutter Developer
+- Fintech and Digital Banking Applications
+- Enterprise Mobile Application Development
+- Mobile Architecture and API Integrations
+- Product Engineering and Mobile Innovation
+
+**LinkedIn:** https://linkedin.com/in/abhijit-sarkar-flutter/
+
+**Portfolio:** https://abhijtdev.netlify.app/
+
+**GitHub:** https://github.com/Abhijitfire
+
+---
+
+### One line of code at a time.
+**Building secure, scalable and meaningful digital experiences.**

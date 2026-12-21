@@ -11,6 +11,7 @@ SHA encryption and SSL pinning were put into place for security.
 Built-in QR code payment system; OTP-based mobile number verification; Bangko Sentral ng Pilipinas (BSP) license
 
 [Get it from the Play Store](https://play.google.com/store/apps/details?id=com.iexceed.unoConsumerBanking&hl=en)
+[Get it from the Play Store](https://play.google.com/store/apps/details?id=com.unotasker.customer&hl=en_IN)
 
 ## Technology Stack
 
